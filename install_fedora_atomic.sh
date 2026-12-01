@@ -126,6 +126,7 @@ flatpak install flathub com.yubico.yubioath -uy
 flatpak install flathub org.remmina.Remmina -uy
 flatpak install flathub org.videolan.VLC -uy
 flatpak install flathub org.gnome.Loupe -uy
+flatpak install flathub com.spotify.Client -uy
 
 # Herdr
 if (command -v herdr || which herdr); then
