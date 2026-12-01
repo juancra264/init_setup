@@ -72,6 +72,7 @@ if ! command -v fd &>/dev/null; then MISSING_PKGS+=("fd-find"); fi
 if ! command -v ncdu &>/dev/null; then MISSING_PKGS+=("ncdu"); fi
 if ! command -v foot &>/dev/null; then MISSING_PKGS+=("foot"); fi
 if ! command -v ncdu &>/dev/null; then MISSING_PKGS+=("ncdu"); fi
+if ! command -v speedtest-cli &>/dev/null; then MISSING_PKGS+=("speedtest-cli"); fi
 
 if [ ${#MISSING_PKGS[@]} -gt 0 ]; then
   echo "📦 The following required packages are missing: ${MISSING_PKGS[*]}"
