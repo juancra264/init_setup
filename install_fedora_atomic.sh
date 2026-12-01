@@ -89,6 +89,9 @@ fi
 # Installing Cliamp (Music streaming)
 curl -fsSL https://cliamp.stream/install.sh | sh
 
+# Fix ssh legacy devices like old switches:
+sudo update-crypto-policies --set LEGACY
+
 #Install zsh-syntax-highlighting
 PACKAGE="zsh-syntax-highlighting"
 # Check if the package is already layered or present in the base image
