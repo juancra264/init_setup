@@ -71,7 +71,6 @@ if ! command -v rg &>/dev/null; then MISSING_PKGS+=("ripgrep"); fi
 if ! command -v fd &>/dev/null; then MISSING_PKGS+=("fd-find"); fi
 if ! command -v ncdu &>/dev/null; then MISSING_PKGS+=("ncdu"); fi
 if ! command -v foot &>/dev/null; then MISSING_PKGS+=("foot"); fi
-if ! &>/dev/null; then MISSING_PKGS+=("ncdu"); fi
 if ! command -v ncdu &>/dev/null; then MISSING_PKGS+=("ncdu"); fi
 
 if [ ${#MISSING_PKGS[@]} -gt 0 ]; then

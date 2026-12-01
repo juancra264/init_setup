@@ -47,4 +47,3 @@ sudo sed -i 's/^#*PermitRootLogin.*/PermitRootLogin no/' "$SSHD_CONFIG"
 sudo systemctl restart ssh
 
 echo "SSH server configured to allow only key-based authentication for user $USER."
-
