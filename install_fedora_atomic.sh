@@ -26,7 +26,7 @@ if [ -f "$KEY_PATH" ]; then
 else
   echo "${red}✗ Generating Ed25519 key${reset}"
   ssh-keygen -t ed25519 -N "" -f "$KEY_PATH" -C "automated_deploy"
-  ssh-keygen -t ed25519 -a 100 -N "" -f $HOME/.ssh/juan_key -C "juancra264@gmail.com"
+  ssh-keygen -t ed25519 -a 100 -N "" -f $HOME/.ssh/juan_key -C "jcramirez@$HOST"
   chmod 700 $HOME/.ssh
   chmod 600 $HOME/.ssh/juan_key
   chmod 644 $HOME/.ssh/juan_key.pub
@@ -91,6 +91,9 @@ curl -fsSL https://cliamp.stream/install.sh | sh
 
 # Fix ssh legacy devices like old switches:
 sudo update-crypto-policies --set LEGACY
+
+# Installing Superwhisper
+curl -fsSL https://tux.superwhisper.com/install.sh | sh
 
 #Install zsh-syntax-highlighting
 PACKAGE="zsh-syntax-highlighting"
