@@ -93,6 +93,7 @@ curl -fsSL https://cliamp.stream/install.sh | sh
 sudo update-crypto-policies --set LEGACY
 
 # Installing Superwhisper
+sudo rpm-ostree install minisign -y
 curl -fsSL https://tux.superwhisper.com/install.sh | sh
 
 #Install zsh-syntax-highlighting
