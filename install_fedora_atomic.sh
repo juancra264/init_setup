@@ -136,6 +136,7 @@ flatpak install flathub org.gnome.Loupe -uy
 flatpak install flathub com.spotify.Client -uy
 flatpak install flathub io.gitlab.librewolf-community -uy
 flatpak install flathub io.github.mlm_games.pomodorot -uy
+flatpak install flathub org.wireshark.Wireshark -uy
 
 # Herdr
 if (command -v herdr || which herdr); then
